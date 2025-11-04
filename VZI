@@ -1,7 +1,0 @@
-cd mapaVZI
-git init
-git add
-git commit-m "Prvo commit projekta"
-git remote add origin kar
-git push -u -f origin neke
-
